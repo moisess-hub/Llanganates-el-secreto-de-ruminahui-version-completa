@@ -1,4 +1,4 @@
-# Llanganates: El Secreto de Rumiñahui (demo)
+# Llanganates: El Secreto de Rumiñahui (version final)
 
 Controles: mover a Rumiñahui con W A S D / flechas / clic en el suelo · atacar: acercarse a un enemigo (el 3.er golpe seguido es más fuerte) · defender: mantener ESPACIO · curar: tocar las hierbas verdes.
 
