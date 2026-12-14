@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cfehbsojwwrc6"]
+
+[ext_resource type="Script" uid="uid://clloqrlkq7hp4" path="res://scripts/bloque4/obstaculo.gd" id="1_thnmi"]
+[ext_resource type="Texture2D" uid="uid://bh3gk6syinwda" path="res://sprites/steelbox.png" id="2_1qa65"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0g7hr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1qa65")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_doymo"]
+size = Vector2(128, 128)
+
+[node name="Steelbox" type="Area2D" unique_id=235677097]
+position = Vector2(1537, 1291)
+script = ExtResource("1_thnmi")
+velocidad = 1000.0
+animacion_rota = "default"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1199176122]
+position = Vector2(156.5, 650)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_0g7hr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=235963794]
+position = Vector2(157, 651)
+shape = SubResource("RectangleShape2D_doymo")

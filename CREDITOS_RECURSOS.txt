@@ -1,0 +1,19 @@
+RECURSOS Y LICENCIAS - LLANGANATES
+
+Música y efectos: carpeta audio/
+- Todo el audio (música, stingers, ambiente y efectos) está sintetizado desde cero con los scripts de
+  herramientas_audio/ (Python, numpy, scipy). Composiciones originales en re menor.
+- audio/ambiente_andino_original.wav: pista ambiental original de la versión anterior (respaldo).
+- No contiene muestras, grabaciones ni melodías comerciales de terceros.
+- No requiere atribución a terceros.
+
+Tipografía: fuentes/Lora-Bold.ttf
+- Licencia: SIL Open Font License (OFL).
+- Consultar fuentes/Lora-OFL.txt para el texto completo de la licencia.
+
+Gráficos y código del proyecto:
+- Dibujos y código propios del proyecto académico.
+
+Imágenes de los capítulos 2 y 3: carpeta imagenes/
+- Ilustraciones originales dibujadas por código (herramientas_arte/generar_imagenes.py). Sin fotos ni material de terceros.
+- Detalles y cómo sustituirlas por fotos de libre uso: imagenes/CREDITOS_IMAGENES.txt

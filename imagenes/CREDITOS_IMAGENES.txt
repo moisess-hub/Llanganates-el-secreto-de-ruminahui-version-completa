@@ -1,0 +1,33 @@
+CRÉDITOS DE LAS IMÁGENES - Capítulos 2 y 3
+==========================================
+
+IMPORTANTE (léelo): estas 4 imágenes NO son fotografías de Wikimedia Commons, Pexels ni Unsplash.
+Al preparar esta entrega no fue posible descargar fotos de esos sitios (el acceso estaba bloqueado),
+así que en lugar de dejar huecos se dibujaron ILUSTRACIONES ORIGINALES por código.
+
+Archivos y autoría
+------------------
+- portada_capitulo2.png      Ilustración original del proyecto. Sin material de terceros.
+- panoramica_llanganates.png Ilustración original del proyecto. Sin material de terceros.
+- portada_capitulo3.png      Ilustración original del proyecto. Sin material de terceros.
+- fogata_juramento.png       Ilustración original del proyecto. Sin material de terceros.
+Generadas con herramientas_arte/generar_imagenes.py (Python, Pillow y numpy).
+Pueden usarse y modificarse libremente dentro de este proyecto; no requieren atribución a terceros.
+
+Cómo reemplazarlas por fotos reales de libre uso (opcional)
+-----------------------------------------------------------
+1. Busca la foto en Wikimedia Commons, Pexels o Unsplash y COMPRUEBA su licencia en la propia página
+   (por ejemplo CC0, dominio público, CC BY, o la licencia propia de Pexels/Unsplash).
+2. Guarda la foto con el MISMO nombre de archivo y el mismo formato PNG (1280 x 720 recomendado).
+   Godot la reimportará solo al abrir el proyecto. No hay que cambiar ningún código.
+3. Anota el crédito aquí abajo (título, autor, sitio, enlace y licencia). Las licencias CC BY exigen atribución.
+
+Plantilla de crédito (copiar y completar):
+  archivo: panoramica_llanganates.png
+  título:  ...
+  autor:   ...
+  fuente:  ... (URL)
+  licencia: ...
+
+Ideas de búsqueda: "páramo neblina Ecuador", "laguna andina", "cordillera Llanganates",
+"fogata campamento noche", "textil andino". Evita fotos con personas identificables salvo que la licencia lo permita.

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b1vygjr21xcmf"]
+
+[ext_resource type="Script" uid="uid://clloqrlkq7hp4" path="res://scripts/bloque4/obstaculo.gd" id="1_81kc7"]
+
+[node name="Obstaculo" type="Area2D" unique_id=634418069]
+script = ExtResource("1_81kc7")
+tipo = 2
+velocidad = 2000.0
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1311747635]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=908651577]
+
+[node name="ZonaInteraccion" type="Area2D" parent="." unique_id=1334701591]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaInteraccion" unique_id=2124127283]

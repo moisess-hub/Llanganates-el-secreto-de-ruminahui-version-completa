@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://chujf2fxly638"]
+
+[ext_resource type="Script" uid="uid://bd4gxuhd23l2p" path="res://scripts/bloque4/huida.gd" id="1_23xur"]
+[ext_resource type="Texture2D" uid="uid://cpfjrs0k1v8px" path="res://sprites/Gemini_Generated_Image_hnmtg4hnmtg4hnmt.jpeg" id="2_23xur"]
+[ext_resource type="Texture2D" uid="uid://b3k4qc1x2yevv" path="res://sprites/suelo/suelo_0.PNG" id="2_co444"]
+[ext_resource type="Script" uid="uid://w3puhaw6lc3x" path="res://scripts/bloque4/fondo.gd" id="2_krl7k"]
+[ext_resource type="PackedScene" uid="uid://cnqe7p5q3sacl" path="res://scenes/bloque4/RuminahuiHuida.tscn" id="2_ys58u"]
+[ext_resource type="Script" uid="uid://bojxjst5p4mpo" path="res://scripts/bloque4/suelo_huida.gd" id="3_krl7k"]
+[ext_resource type="Texture2D" uid="uid://c7t1obedk0v42" path="res://sprites/suelo/suelo_1.PNG" id="3_qtt8l"]
+[ext_resource type="Texture2D" uid="uid://7waqihcl0tpm" path="res://sprites/suelo/suelo_2.PNG" id="4_krl7k"]
+[ext_resource type="Texture2D" uid="uid://c8vblerx866uj" path="res://sprites/suelo/suelo_3.PNG" id="5_1wpf2"]
+[ext_resource type="Texture2D" uid="uid://cokbvjg781n4b" path="res://sprites/suelo/suelo_4.PNG" id="6_x2jb5"]
+[ext_resource type="Texture2D" uid="uid://lwydck2nqq5c" path="res://sprites/suelo/suelo_5.PNG" id="7_koa56"]
+[ext_resource type="Texture2D" uid="uid://d4nt0utom7o8t" path="res://sprites/Españoles/frame_002 (1).png" id="12_mgn5h"]
+[ext_resource type="Texture2D" uid="uid://b2116qyuqhoas" path="res://sprites/Españoles/frame_003 (1).png" id="13_ww2hp"]
+[ext_resource type="Texture2D" uid="uid://wq0v177rgma4" path="res://sprites/Españoles/frame_005 (1).png" id="14_mhr72"]
+[ext_resource type="Texture2D" uid="uid://bdkecpnw7vmjx" path="res://sprites/Españoles/frame_006 (1).png" id="15_i7ujp"]
+[ext_resource type="Texture2D" uid="uid://chjtrobvvtl80" path="res://sprites/Españoles/frame_007 (1).png" id="16_etpyk"]
+[ext_resource type="Texture2D" uid="uid://biwklyw4osv21" path="res://sprites/Españoles/frame_009 (1).png" id="17_xro3r"]
+[ext_resource type="Texture2D" uid="uid://kfy8ec7ucpkj" path="res://sprites/Españoles/frame_010 (1).png" id="18_jhysx"]
+[ext_resource type="Script" uid="uid://sbjkimo86u8o" path="res://scripts/bloque4/generador_obstaculos.gd" id="19_i7ujp"]
+[ext_resource type="PackedScene" uid="uid://cljeho7prahid" path="res://scenes/bloque4/box.tscn" id="20_etpyk"]
+[ext_resource type="PackedScene" uid="uid://dydcenhkpr5xl" path="res://scenes/bloque4/spike.tscn" id="21_xro3r"]
+[ext_resource type="PackedScene" uid="uid://cfehbsojwwrc6" path="res://scenes/bloque4/steelbox.tscn" id="22_jhysx"]
+[ext_resource type="PackedScene" path="res://scenes/bloque4/HudHuida.tscn" id="23_hud"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rjwl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_co444")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qtt8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_krl7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1wpf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x2jb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_koa56")
+}],
+"loop": 1,
+"name": &"baja",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_co444")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qtt8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_krl7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1wpf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x2jb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_koa56")
+}],
+"loop": 1,
+"name": &"normal",
+"speed": 3.5
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rjwl1"]
+size = Vector2(1279.6094, 129.5)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0g7hr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_mgn5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ww2hp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_mhr72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_i7ujp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_etpyk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_xro3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_jhysx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Rumiñahui" type="Node2D" unique_id=1664147914]
+script = ExtResource("1_23xur")
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=577700492]
+position = Vector2(1076.6808, 146.38002)
+scale = Vector2(1.4418124, 1.4418124)
+texture = ExtResource("2_23xur")
+script = ExtResource("2_krl7k")
+
+[node name="Suelo" type="StaticBody2D" parent="." unique_id=1399747115]
+position = Vector2(445, 294)
+script = ExtResource("3_krl7k")
+
+[node name="AnimacionSuelo" type="AnimatedSprite2D" parent="Suelo" unique_id=1760059278]
+position = Vector2(195.5, 66.75)
+scale = Vector2(1.0134493, 1.009142)
+sprite_frames = SubResource("SpriteFrames_rjwl1")
+animation = &"normal"
+frame_progress = 0.81545436
+speed_scale = 1.5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=1831171006]
+modulate = Color(0.21755645, 0.42864075, 0.28681427, 1)
+self_modulate = Color(0.20687437, 0.7012969, 0.37108672, 1)
+position = Vector2(195, 434.75)
+shape = SubResource("RectangleShape2D_rjwl1")
+debug_color = Color(0.07450981, 0.29411766, 0.14509805, 1)
+
+[node name="Personajes" type="Node2D" parent="." unique_id=300475051]
+
+[node name="RuminahuiHuida" parent="Personajes" unique_id=2095036946 groups=["jugador"] instance=ExtResource("2_ys58u")]
+position = Vector2(381, 672)
+fuerza_salto = 1250.0
+gravedad = 3000.0
+
+[node name="Españoles" type="AnimatedSprite2D" parent="." unique_id=662717426]
+position = Vector2(174.00002, 596.00006)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_0g7hr")
+frame_progress = 0.16423205
+
+[node name="GeneradorObstaculos" type="Node2D" parent="." unique_id=407091199]
+script = ExtResource("19_i7ujp")
+escena_box = ExtResource("20_etpyk")
+escena_spike = ExtResource("21_xro3r")
+escena_steelbox = ExtResource("22_jhysx")
+intervalo_maximo = 2.0
+velocidad_obstaculos = 1000.0
+
+[node name="HudHuida" parent="." unique_id=1734002201 instance=ExtResource("23_hud")]

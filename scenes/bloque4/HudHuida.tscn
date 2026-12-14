@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://d4anobo3kfxie"]
+
+[ext_resource type="Script" uid="uid://dv35o0mp4ulw1" path="res://scripts/bloque4/hud_huida.gd" id="1_hud"]
+
+[node name="HudHuida" type="CanvasLayer" unique_id=104320387]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Contador" type="PanelContainer" parent="." unique_id=816937849]
+offset_left = 1060.0
+offset_top = 24.0
+offset_right = 1256.0
+offset_bottom = 120.0
+
+[node name="Margen" type="MarginContainer" parent="Contador" unique_id=2068378536]
+layout_mode = 2
+
+[node name="Columna" type="VBoxContainer" parent="Contador/Margen" unique_id=1068580323]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Contador/Margen/Columna" unique_id=1669667250]
+layout_mode = 2
+text = "ESQUIVADOS"
+horizontal_alignment = 1
+
+[node name="Valor" type="Label" parent="Contador/Margen/Columna" unique_id=1947763331]
+layout_mode = 2
+text = "0/15"
+horizontal_alignment = 1
+
+[node name="Ayuda" type="Label" parent="." unique_id=86157118]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 620.0
+offset_bottom = 60.0
+text = "ESPACIO / W / ↑ : saltar  
+  "
+
+[node name="PantallaDerrota" type="Control" parent="." unique_id=533541689]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Velo" type="ColorRect" parent="PantallaDerrota" unique_id=1523924714]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0, 0, 0.6)
+
+[node name="Centro" type="CenterContainer" parent="PantallaDerrota" unique_id=1909195474]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="PantallaDerrota/Centro" unique_id=304953510]
+layout_mode = 2
+
+[node name="Margen" type="MarginContainer" parent="PantallaDerrota/Centro/Panel" unique_id=2041332579]
+layout_mode = 2
+
+[node name="Columna" type="VBoxContainer" parent="PantallaDerrota/Centro/Panel/Margen" unique_id=1729123078]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="PantallaDerrota/Centro/Panel/Margen/Columna" unique_id=1879671665]
+layout_mode = 2
+text = "¡Te han atrapado!"
+horizontal_alignment = 1
+
+[node name="Detalle" type="Label" parent="PantallaDerrota/Centro/Panel/Margen/Columna" unique_id=1982381054]
+layout_mode = 2
+text = "Los españoles alcanzaron a Rumiñahui."
+horizontal_alignment = 1
+
+[node name="BotonReintentar" type="Button" parent="PantallaDerrota/Centro/Panel/Margen/Columna" unique_id=812699781]
+layout_mode = 2
+text = "Reintentar"
+
+[node name="PantallaVictoria" type="Control" parent="." unique_id=744214698]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Velo" type="ColorRect" parent="PantallaVictoria" unique_id=1341306230]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.55)
+
+[node name="Centro" type="CenterContainer" parent="PantallaVictoria" unique_id=636052405]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="PantallaVictoria/Centro" unique_id=1331298961]
+layout_mode = 2
+
+[node name="Margen" type="MarginContainer" parent="PantallaVictoria/Centro/Panel" unique_id=1093991670]
+layout_mode = 2
+
+[node name="Columna" type="VBoxContainer" parent="PantallaVictoria/Centro/Panel/Margen" unique_id=578247425]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="PantallaVictoria/Centro/Panel/Margen/Columna" unique_id=963524009]
+layout_mode = 2
+text = "¡VICTORIA!"
+horizontal_alignment = 1
+
+[node name="Detalle" type="Label" parent="PantallaVictoria/Centro/Panel/Margen/Columna" unique_id=1105183043]
+layout_mode = 2
+text = "Rumiñahui esquivó 15/15 obstáculos y dejó atrás al ejército español."
+horizontal_alignment = 1
+
+[node name="BotonContinuar" type="Button" parent="PantallaVictoria/Centro/Panel/Margen/Columna" unique_id=845790806]
+layout_mode = 2
+text = "Continuar"

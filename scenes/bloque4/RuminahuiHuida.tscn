@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://cnqe7p5q3sacl"]
+
+[ext_resource type="Script" uid="uid://cgtr26boiwq6v" path="res://scripts/bloque4/personaje_huida.gd" id="1_uepw6"]
+[ext_resource type="Texture2D" uid="uid://dk5fso434jl05" path="res://sprites/ruminahui/ruminahui_atacar_0.png" id="2_04nd1"]
+[ext_resource type="Texture2D" uid="uid://qywhqkhnmlui" path="res://sprites/ruminahui/ruminahui_atacar_1.png" id="3_7cmn2"]
+[ext_resource type="Texture2D" uid="uid://d2ao7fyq1rghy" path="res://sprites/ruminahui/ruminahui_atacar_2.png" id="4_kvmpc"]
+[ext_resource type="Texture2D" uid="uid://dpob82gw8npkp" path="res://sprites/ruminahui/ruminahui_atacar_3.png" id="5_n58vj"]
+[ext_resource type="Texture2D" uid="uid://ccrhotgjfiu5j" path="res://sprites/ruminahui/ruminahui_atacar_4.png" id="6_a0hd1"]
+[ext_resource type="Texture2D" uid="uid://cr6lfaqr7y553" path="res://sprites/ruminahui/ruminahui_especial_0.png" id="7_smg4m"]
+[ext_resource type="Texture2D" uid="uid://bf4eou63lh8y5" path="res://sprites/ruminahui/ruminahui_especial_1.png" id="8_op5yn"]
+[ext_resource type="Texture2D" uid="uid://b0xrkrktpbp2c" path="res://sprites/ruminahui/ruminahui_especial_2.png" id="9_gvma1"]
+[ext_resource type="Texture2D" uid="uid://cfhufy4yvq34q" path="res://sprites/ruminahui/ruminahui_especial_3.png" id="10_rkdvg"]
+[ext_resource type="Texture2D" uid="uid://blroibvagdfnn" path="res://sprites/ruminahui/ruminahui_caminar_0.png" id="11_034tv"]
+[ext_resource type="Texture2D" uid="uid://bn8r3yhyde6wl" path="res://sprites/ruminahui/ruminahui_caminar_1.png" id="12_qmdbe"]
+[ext_resource type="Texture2D" uid="uid://bupac7wpbvdfy" path="res://sprites/ruminahui/ruminahui_caminar_2.png" id="13_dljel"]
+[ext_resource type="Texture2D" uid="uid://tkbu6nk37e2v" path="res://sprites/ruminahui/ruminahui_caminar_3.png" id="14_5b48a"]
+[ext_resource type="Texture2D" uid="uid://kbtrn4p6y5fb" path="res://sprites/ruminahui/ruminahui_correr_0.png" id="15_sjqpi"]
+[ext_resource type="Texture2D" uid="uid://bc3b5bgki5y1f" path="res://sprites/ruminahui/ruminahui_correr_1.png" id="16_485wy"]
+[ext_resource type="Texture2D" uid="uid://dohp6imgb85yl" path="res://sprites/ruminahui/ruminahui_correr_2.png" id="17_ko2ub"]
+[ext_resource type="Texture2D" uid="uid://enqw61wmoayv" path="res://sprites/ruminahui/ruminahui_correr_3.png" id="18_emtjb"]
+[ext_resource type="Texture2D" uid="uid://codp1jabc41oy" path="res://sprites/ruminahui/ruminahui_correr_4.png" id="19_f7yru"]
+[ext_resource type="Texture2D" uid="uid://b8d83cll2vbxk" path="res://sprites/ruminahui/ruminahui_herido_1.png" id="20_yl1t8"]
+[ext_resource type="Texture2D" uid="uid://cgc7b3gpgy24r" path="res://sprites/ruminahui/ruminahui_herido_0.png" id="21_oueha"]
+[ext_resource type="Texture2D" uid="uid://dw5ite54ce5er" path="res://sprites/ruminahui/ruminahui_derrota_0.png" id="22_b05fr"]
+[ext_resource type="Texture2D" uid="uid://b0qmkgepcd14l" path="res://sprites/ruminahui/ruminahui_derrota_1.png" id="23_lw6la"]
+[ext_resource type="Texture2D" uid="uid://cdu7oei7yq8mx" path="res://sprites/ruminahui/ruminahui_quieto_0.png" id="24_iplpu"]
+[ext_resource type="Texture2D" uid="uid://6ejht51pyqx6" path="res://sprites/ruminahui/ruminahui_quieto_1.png" id="25_ywe7h"]
+[ext_resource type="Texture2D" uid="uid://b1t6oruim004q" path="res://sprites/ruminahui/ruminahui_quieto_3.png" id="26_spl84"]
+[ext_resource type="Texture2D" uid="uid://b8h2pvrtn8tsx" path="res://sprites/ruminahui/ruminahui_saltar_0.png" id="27_vuss0"]
+[ext_resource type="Texture2D" uid="uid://drv6s5nvirbrq" path="res://sprites/ruminahui/ruminahui_saltar_1.png" id="28_c6lax"]
+[ext_resource type="Texture2D" uid="uid://di4ftnf0f8at0" path="res://sprites/ruminahui/ruminahui_saltar_2.png" id="29_xa3r4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_snju1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_04nd1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7cmn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kvmpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n58vj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n58vj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n58vj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_a0hd1")
+}],
+"loop": 0,
+"name": &"atacar",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_smg4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_op5yn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gvma1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rkdvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_smg4m")
+}],
+"loop": 0,
+"name": &"boost",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_034tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qmdbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dljel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5b48a")
+}],
+"loop": 1,
+"name": &"caminar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_sjqpi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_485wy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ko2ub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_emtjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_f7yru")
+}],
+"loop": 1,
+"name": &"correr",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_yl1t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_oueha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_b05fr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_lw6la")
+}],
+"loop": 0,
+"name": &"derrota",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_yl1t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_oueha")
+}],
+"loop": 0,
+"name": &"herido",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_iplpu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ywe7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_spl84")
+}],
+"loop": 1,
+"name": &"quieto",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_vuss0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_c6lax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_c6lax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_c6lax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_xa3r4")
+}],
+"loop": 0,
+"name": &"saltar",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6pwp0"]
+size = Vector2(83, 112)
+
+[node name="RuminahuiHuida" type="CharacterBody2D" unique_id=2095036946]
+position = Vector2(28, -42)
+script = ExtResource("1_uepw6")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1056880501]
+position = Vector2(160, -100)
+sprite_frames = SubResource("SpriteFrames_snju1")
+animation = &"correr"
+frame_progress = 0.39506125
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2007266408]
+position = Vector2(136, -64)
+shape = SubResource("RectangleShape2D_6pwp0")

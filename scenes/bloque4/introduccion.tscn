@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://db21iursh5xum"]
+
+[ext_resource type="Script" uid="uid://4yqbcmfcfpcx" path="res://scripts/bloque4/introduccion.gd" id="1_wrikx"]
+[ext_resource type="Script" uid="uid://crotxnyb0ip84" path="res://scripts/bloque4/caja_texto.gd" id="3_ipchk"]
+[ext_resource type="Texture2D" uid="uid://cpfjrs0k1v8px" path="res://sprites/Gemini_Generated_Image_hnmtg4hnmtg4hnmt.jpeg" id="3_wrikx"]
+
+[node name="Introduccion" type="Node2D" unique_id=2053469492]
+script = ExtResource("1_wrikx")
+
+[node name="Interfaz" type="CanvasLayer" parent="." unique_id=1312153582]
+
+[node name="CajaTexto" type="PanelContainer" parent="Interfaz" unique_id=2109992813]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_ipchk")
+
+[node name="Transicion" type="ColorRect" parent="Interfaz" unique_id=48360648]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Fondo_jpg" type="Sprite2D" parent="." unique_id=489833858]
+position = Vector2(838.05615, 360.84)
+scale = Vector2(1.1223749, 1.122375)
+texture = ExtResource("3_wrikx")

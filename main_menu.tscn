@@ -1,0 +1,481 @@
+[gd_scene format=3 uid="uid://ssupi6wnvn7y"]
+
+[ext_resource type="Script" uid="uid://dbs5iuyoag3xo" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://rifcd2p740s6" path="res://Ruinas encantadas al atardecer.png" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://bhtwvbo38kuj3" path="res://assetsiu/PLACA COLUMNA 1.png" id="3_fu7sn"]
+[ext_resource type="FontFile" uid="uid://1g1b74xk3f4n" path="res://assetsiu/Cinzel-ExtraBold.ttf" id="3_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://cfqbmnxuvy3wm" path="res://assetsiu/PLACA COLUMNA 2.png" id="4_jix8l"]
+[ext_resource type="FontFile" uid="uid://d1qg7uvng0555" path="res://assetsiu/Cinzel-Medium.ttf" id="4_qe12f"]
+[ext_resource type="Texture2D" uid="uid://c1v36uc1eooub" path="res://assetsiu/PLACA COLUMNA 3.png" id="5_glbon"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7vrkn"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8qtwp"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0o4t1"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jix8l"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("4_jix8l")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0k4wn"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("4_jix8l")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j5v2v"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("4_jix8l")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iotk1"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("4_jix8l")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nlkkf"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("5_glbon")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w44g7"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("5_glbon")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cm266"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("5_glbon")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g8g3n"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("5_glbon")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qe12f"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 85.0
+texture_margin_top = 38.0
+texture_margin_right = 85.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8u0te"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oiatc"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e5qqf"]
+content_margin_left = 75.0
+content_margin_top = 34.0
+content_margin_right = 75.0
+content_margin_bottom = 24.0
+texture = ExtResource("3_fu7sn")
+texture_margin_left = 80.0
+texture_margin_top = 38.0
+texture_margin_right = 80.0
+texture_margin_bottom = 28.0
+
+[node name="Main Menu" type="Control" unique_id=934398436]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="TextureRect" parent="." unique_id=673483206]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_7vrkn")
+expand_mode = 1
+stretch_mode = 6
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="FogBack" type="ColorRect" parent="." unique_id=37560657]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Shade" type="ColorRect" parent="." unique_id=1727525270]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.043137256, 0.05882353, 0.078431375, 0.34901962)
+
+[node name="FogFront" type="ColorRect" parent="." unique_id=1417837892]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Layout" type="MarginContainer" parent="." unique_id=1183012497]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxMain" type="VBoxContainer" parent="Layout" unique_id=464498716]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="Layout/VBoxMain" unique_id=628456740]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9865367, 0.75098825, 0.49836117, 1)
+theme_override_colors/font_outline_color = Color(0.101960786, 0.05490196, 0.02745098, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_nlkkf")
+theme_override_font_sizes/font_size = 56
+text = "LLANGANATES"
+
+[node name="SubtitleLabel" type="Label" parent="Layout/VBoxMain" unique_id=1411326073]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9019608, 0.6392157, 1)
+theme_override_colors/font_shadow_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_colors/font_outline_color = Color(0.101960786, 0.05490196, 0.02745098, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_qe12f")
+theme_override_font_sizes/font_size = 26
+text = "EL SECRETO DE RUMIÑAHUI"
+
+[node name="Spacer" type="Control" parent="Layout/VBoxMain" unique_id=1951290519]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="ButtonsBox" type="VBoxContainer" parent="Layout/VBoxMain" unique_id=212612670]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BtnIniciar" type="Button" parent="Layout/VBoxMain/ButtonsBox" unique_id=1358169566]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8qtwp")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dy7ct")
+theme_override_styles/focus = SubResource("StyleBoxTexture_0o4t1")
+text = "INICIAR HISTORIA"
+
+[node name="BtnEscuadron" type="Button" parent="Layout/VBoxMain/ButtonsBox" unique_id=426188]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_jix8l")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0k4wn")
+theme_override_styles/hover = SubResource("StyleBoxTexture_j5v2v")
+theme_override_styles/focus = SubResource("StyleBoxTexture_iotk1")
+text = "EL ESCUADRÓN"
+
+[node name="BtnCreditos" type="Button" parent="Layout/VBoxMain/ButtonsBox" unique_id=1203757409]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_nlkkf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_w44g7")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cm266")
+theme_override_styles/focus = SubResource("StyleBoxTexture_g8g3n")
+text = "CRÉDITOS"
+
+[node name="BtnSalir" type="Button" parent="Layout/VBoxMain/ButtonsBox" unique_id=1158350573]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_qe12f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8u0te")
+theme_override_styles/hover = SubResource("StyleBoxTexture_oiatc")
+theme_override_styles/focus = SubResource("StyleBoxTexture_e5qqf")
+text = "SALIR"
+
+[node name="PopupEscuadron" type="Control" parent="." unique_id=787139606]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="PopupEscuadron" unique_id=813454708]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.54901963)
+
+[node name="Center" type="CenterContainer" parent="PopupEscuadron/Dim" unique_id=125011372]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelEscuadron" type="PanelContainer" parent="PopupEscuadron/Dim/Center" unique_id=803667086]
+custom_minimum_size = Vector2(780, 480)
+layout_mode = 2
+
+[node name="Margin" type="MarginContainer" parent="PopupEscuadron/Dim/Center/PanelEscuadron" unique_id=737038196]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="PopupEscuadron/Dim/Center/PanelEscuadron/Margin" unique_id=1103407603]
+layout_mode = 2
+
+[node name="TituloEscuadron" type="Label" parent="PopupEscuadron/Dim/Center/PanelEscuadron/Margin/VBox" unique_id=1594206520]
+unique_name_in_owner = true
+layout_mode = 2
+text = "EL ESCUADRÓN"
+
+[node name="TextoEscuadron" type="RichTextLabel" parent="PopupEscuadron/Dim/Center/PanelEscuadron/Margin/VBox" unique_id=262199208]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+
+[node name="BtnCerrarEscuadron" type="Button" parent="PopupEscuadron/Dim/Center/PanelEscuadron/Margin/VBox" unique_id=1434767825]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CERRAR"
+
+[node name="PopupCreditos" type="Control" parent="." unique_id=494205477]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="PopupCreditos" unique_id=1436991473]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.54901963)
+
+[node name="Center" type="CenterContainer" parent="PopupCreditos/Dim" unique_id=1667617982]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelCreditos" type="PanelContainer" parent="PopupCreditos/Dim/Center" unique_id=1992408748]
+custom_minimum_size = Vector2(780, 480)
+layout_mode = 2
+
+[node name="Margin" type="MarginContainer" parent="PopupCreditos/Dim/Center/PanelCreditos" unique_id=343437368]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="PopupCreditos/Dim/Center/PanelCreditos/Margin" unique_id=1409444706]
+layout_mode = 2
+
+[node name="TituloCreditos" type="Label" parent="PopupCreditos/Dim/Center/PanelCreditos/Margin/VBox" unique_id=1569119098]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Creditos del proyecto: "
+
+[node name="TextoCreditos" type="RichTextLabel" parent="PopupCreditos/Dim/Center/PanelCreditos/Margin/VBox" unique_id=96996945]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+text = "Llanganates; El secreto de Rumiñahui
+Un proyecto de PixelPy
+
+DIRECCIÓN Y LIDERAZGO
+Dirección y Liderazgo: German Gustavo Chele Ortega
+
+MUNDO Y ARTE 2D
+Diseño de Mundo y Arte: Doménica Nicole Sanchez Apolinario, Elizabeth Abigail Carriel Ronquillo
+
+PROGRAMACIÓN Y SISTEMAS
+Código: German Gustavo Chele Ortega, Doménica Nicole Sanchez Apolinario, Elizabeth Abigail Carriel Ronquillo, Moisés Alejandro Salazar Vargas
+
+PRUEBAS Y CALIDAD (QA)
+Testers: German Gustavo Chele Ortega, Moisés Alejandro Salazar Vargas
+
+AGRADECIMIENTOS
+Agradecimientos: German Gustavo Chele Ortega
+
+Gracias por jugar Llanganates; El secreto de Rumiñahui.
+PixelPy"
+
+[node name="BtnCerrarCreditos" type="Button" parent="PopupCreditos/Dim/Center/PanelCreditos/Margin/VBox" unique_id=668423686]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CERRAR"
+
+[node name="Musica" type="AudioStreamPlayer2D" parent="." unique_id=1306885028]
+unique_name_in_owner = true
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=1255269458]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0022552183, 0.004387817, 0.000900071, 1)

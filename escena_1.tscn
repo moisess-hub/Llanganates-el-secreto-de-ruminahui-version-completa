@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://dgwo562ktsxn"]
+
+[ext_resource type="Texture2D" uid="uid://dtvu6rjdqlvjh" path="res://assetsiu/Mountain_Morning_4.jpg" id="1_wr8hk"]
+[ext_resource type="Texture2D" uid="uid://dvedtr44fblmb" path="res://assetsiu/Screenshot 2026-12-10 202129 (1).png" id="2_c1o2m"]
+[ext_resource type="Texture2D" uid="uid://bai1msywk2dwa" path="res://assetsiu/Screenshot 2026-12-11 190134.png" id="3_mmdal"]
+[ext_resource type="Script" path="res://escena_1.gd" id="4_juego"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7fvyq"]
+radius = 2.5
+height = 37.5
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_e3ijm"]
+
+[node name="Escena1" type="Node2D" unique_id=624703564]
+script = ExtResource("4_juego")
+
+[node name="FondoMontaña" type="Sprite2D" parent="." unique_id=18044561]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_wr8hk")
+centered = false
+
+[node name="Personajes" type="Node2D" parent="." unique_id=538852998]
+scale = Vector2(0.8, 0.8)
+
+[node name="Rumiñahui" type="CharacterBody2D" parent="Personajes" unique_id=1557535822]
+position = Vector2(220, 550)
+
+[node name="Sprite2D" type="Sprite2D" parent="Personajes/Rumiñahui" unique_id=104825815]
+texture = ExtResource("2_c1o2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Personajes/Rumiñahui" unique_id=224349319]
+position = Vector2(-5, 156.25)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_7fvyq")
+
+[node name="Acompañante1" type="CharacterBody2D" parent="Personajes" unique_id=366012880]
+position = Vector2(150, 510)
+
+[node name="Sprite2D" type="Sprite2D" parent="Personajes/Acompañante1" unique_id=558910892]
+texture = ExtResource("3_mmdal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Personajes/Acompañante1" unique_id=176580174]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_e3ijm")
+
+[node name="Acompañante2" type="CharacterBody2D" parent="Personajes" unique_id=859006421]
+position = Vector2(150, 500)
+
+[node name="Sprite2D" type="Sprite2D" parent="Personajes/Acompañante2" unique_id=369251452]
+texture = ExtResource("3_mmdal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Personajes/Acompañante2" unique_id=530420151]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_e3ijm")
+
+[node name="Acompañante3" type="CharacterBody2D" parent="Personajes" unique_id=760002731]
+position = Vector2(150, 450)
+
+[node name="Sprite2D" type="Sprite2D" parent="Personajes/Acompañante3" unique_id=1927745299]
+texture = ExtResource("3_mmdal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Personajes/Acompañante3" unique_id=250680956]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_e3ijm")
+
+[node name="Acompañante4" type="CharacterBody2D" parent="Personajes" unique_id=1007458052]
+position = Vector2(150, 410)
+
+[node name="Sprite2D" type="Sprite2D" parent="Personajes/Acompañante4" unique_id=1595276997]
+texture = ExtResource("3_mmdal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Personajes/Acompañante4" unique_id=1825833231]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_e3ijm")

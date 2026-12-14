@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dydcenhkpr5xl"]
+
+[ext_resource type="Script" uid="uid://clloqrlkq7hp4" path="res://scripts/bloque4/obstaculo.gd" id="1_v274c"]
+[ext_resource type="Texture2D" uid="uid://deocmx1k2vj1f" path="res://sprites/spike.png" id="2_n22hv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rjwl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_n22hv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_q1giu"]
+radius = 16.0
+height = 88.0
+
+[node name="Spike" type="Area2D" unique_id=634418069]
+position = Vector2(1631, 1311)
+script = ExtResource("1_v274c")
+velocidad = 600.0
+animacion_rota = "default"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=321992391]
+position = Vector2(150, 625)
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_rjwl1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=908651577]
+position = Vector2(152, 620)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_q1giu")

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://deq13hxxuki33"]
+
+[ext_resource type="Script" uid="uid://sh4con0x2sba" path="res://intro.gd" id="1_7a8ye"]
+[ext_resource type="Texture2D" uid="uid://dxebbj2l4erie" path="res://assetsiu/615612b6-18d9-4c93-b36b-722816d8faa9.png" id="2_0a7ni"]
+[ext_resource type="FontFile" uid="uid://d1qg7uvng0555" path="res://assetsiu/Cinzel-Medium.ttf" id="3_y72e6"]
+
+[node name="Intro" type="Control" unique_id=91134766]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7a8ye")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=612193412]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0a7ni")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="." unique_id=112635842]
+custom_minimum_size = Vector2(620, 900)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -450.0
+offset_right = 310.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_y72e6")
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
