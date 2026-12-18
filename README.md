@@ -222,3 +222,24 @@ Controles de la huida: ESPACIO / W / ↑ saltar · E romper la caja café (tambi
 Audio reutilizado (AudioManager): música `batalla` en la huida, `exploracion` en la intro, texto final y créditos;
 `paso_tierra` al saltar/aterrizar, `habilidad_lista` al sumar, `golpe_lanza`/`golpe_maza` + `stinger_derrota` al chocar,
 `stinger_victoria` + `tesoro_hallazgo` al ganar, `transicion_escena`, `misterio_revelacion`, `ui_click`/`ui_hover`.
+Llanganates; El secreto de Rumiñahui
+Un proyecto de PixelPy
+
+DIRECCIÓN Y LIDERAZGO
+Dirección y Liderazgo: German Gustavo Chele Ortega
+
+MUNDO Y ARTE 2D
+Diseño de Mundo y Arte: Doménica Nicole Sanchez Apolinario, Elizabeth Abigail Carriel Ronquillo
+
+PROGRAMACIÓN Y SISTEMAS
+Código: German Gustavo Chele Ortega, Doménica Nicole Sanchez Apolinario, Elizabeth Abigail Carriel Ronquillo, Moisés Alejandro Salazar Vargas
+
+PRUEBAS Y CALIDAD (QA)
+Testers: German Gustavo Chele Ortega, Moisés Alejandro Salazar Vargas
+
+AGRADECIMIENTOS
+Agradecimientos: German Gustavo Chele Ortega
+
+Gracias por jugar Llanganates; El secreto de Rumiñahui.
+PixelPy
+
