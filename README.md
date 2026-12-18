@@ -222,6 +222,8 @@ Controles de la huida: ESPACIO / W / ↑ saltar · E romper la caja café (tambi
 Audio reutilizado (AudioManager): música `batalla` en la huida, `exploracion` en la intro, texto final y créditos;
 `paso_tierra` al saltar/aterrizar, `habilidad_lista` al sumar, `golpe_lanza`/`golpe_maza` + `stinger_derrota` al chocar,
 `stinger_victoria` + `tesoro_hallazgo` al ganar, `transicion_escena`, `misterio_revelacion`, `ui_click`/`ui_hover`.
+
+
 Llanganates; El secreto de Rumiñahui
 Un proyecto de PixelPy
 
