@@ -96,7 +96,7 @@ Llanganates/
 2. Sube TODO el contenido de la carpeta del proyecto (incluida `docs/` con los archivos exportados).
    Recomendado: GitHub Desktop (la web de GitHub solo admite archivos de hasta 25 MB y `index.wasm` suele pesar más).
 3. En el repositorio: Settings -> Pages -> Source: "Deploy from a branch" -> Branch: main, carpeta /docs -> Save.
-4. Espera 1-3 minutos. El enlace será: https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+4. Espera 1-3 minutos. El enlace será: https://moisess-hub.github.io/Llanganates-el-secreto-de-ruminahui-version-completa/
 
 
 ## Audio
