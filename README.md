@@ -1,5 +1,7 @@
 # Llanganates: El Secreto de Rumiñahui (version final)
 
+Integrantes: Germán Chele (Capitán), Doménica Nicole Sanchez, Elizabeth Abigail Carriel, Salazar Vargas Moisés.
+
 Controles: mover a Rumiñahui con W A S D / flechas / clic en el suelo · atacar: acercarse a un enemigo (el 3.er golpe seguido es más fuerte) · defender: mantener ESPACIO · curar: tocar las hierbas verdes.
 
 ## Control manual del escuadrón
